@@ -69,7 +69,7 @@ jobs:
             -k "$HOME/Library/Keychains/login.keychain-db"
 
       - name: Build signed and notarized application
-        uses: tauri-apps/tauri-action@1deb371b0cd8bd54025b384f1cd735e725c4060f # v1.0.0
+        uses: tauri-apps/tauri-action@2bdb93444bec41549fade7826d20ae1631b599eb # v1.0.1
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           # Only a build made here checks for updates when it starts.
